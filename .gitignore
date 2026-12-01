@@ -55,4 +55,3 @@ reports/
 models/
 
 # Temporarily exclude notebook until outputs are cleaned
-notebooks/*.ipynb
