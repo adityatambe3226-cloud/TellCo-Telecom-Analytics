@@ -122,7 +122,7 @@ Open the local URL displayed in your terminal, usually `http://localhost:8501`.
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/adityatambe3226-cloud/TellCo-Telecom-Analytics.git
 cd TellCo_Telecom_Analytics
 ```
 
