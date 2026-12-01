@@ -160,5 +160,8 @@ Detailed project methodology and analytical limitations are available in the `do
 **Aditya Tambe**
 
 ---
+## Project Presentation
+
+[View / Download TellCo Telecom Analytics Presentation](./TellCo_Telecom_Analytics_Professional_Presentation.pptx)
 
 *TellCo Telecom Analytics — Turning Telecom Data into Business Insights.*
